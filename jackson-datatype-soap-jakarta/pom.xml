@@ -91,7 +91,7 @@
             <plugin>
                 <groupId>org.apache.cxf</groupId>
                 <artifactId>cxf-codegen-plugin</artifactId>
-                <version>4.2.4</version>
+                <version>4.2.5</version>
                 <executions>
                     <execution>
                         <id>generate-test-sources</id>
